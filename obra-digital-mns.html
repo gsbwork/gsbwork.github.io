@@ -46,17 +46,29 @@
 
   <section>
     <h2>Minha atuação</h2>
-    <p>Faço parte de uma equipe de desenvolvedores contratada pela MNS Engenharia, sem hierarquia de chefia. Desde agosto de 2026 fiz mais de 300 commits, principalmente no app e no portal (front-end), com trabalho também na API, nos contratos e na especificação das telas. Entre as entregas:</p>
+    <p>Faço parte de uma equipe de desenvolvedores contratada pela MNS Engenharia, sem hierarquia de chefia. Desde agosto de 2026 fiz mais de 300 commits, entre funcionalidades, correções, testes e documentação, no app, no portal, na API e nos contratos compartilhados.</p>
+    <h3>App de campo (Expo / React Native)</h3>
     <ul class="plain">
-      <li><strong>Entrar com biometria</strong> no app de campo, com a credencial do aparelho guardada no cofre e revogada na hora quando o acesso da pessoa é removido.</li>
-      <li><strong>Alertas do escritório no app</strong>, com notificação push que abre o alerta e leitor de PDF dentro do app.</li>
-      <li><strong>Solicitação de material</strong> pelo app de campo.</li>
-      <li>Card <strong>“Requer sua atenção”</strong> no dashboard, com marcos atrasados e do dia por coordenador (API e tela).</li>
-      <li><strong>Histórico de alterações</strong> de papéis e parâmetros da operação, com proteção contra gravações simultâneas.</li>
-      <li><strong>E-mail de obras novas</strong> ao coordenador às 12h e às 18h, enviado por fila e sem duplicar, e selo “Nova” na listagem.</li>
-      <li><strong>Protótipos e especificação de 53 telas mobile</strong>, mais ferramentas que geram os PNGs e uma versão navegável dos protótipos.</li>
+      <li>Câmera com carimbo e <strong>GPS validado na captura</strong> (idade da leitura, última posição conhecida, liga só com a tela em foco).</li>
+      <li><strong>Fila de envio de fotos</strong> com tratamento de falta de conexão, reenvio e faixa “Sem conexão”.</li>
+      <li><strong>Diário</strong> com meta do dia, escolha da obra e paginação; indicadores pessoais e sincronização manual no Perfil.</li>
+      <li><strong>Alertas do escritório</strong> com notificação push que abre o alerta e leitor de PDF dentro do app; notificações com desenho por tipo.</li>
+      <li><strong>Solicitação de material</strong>, leitor de projetos na obra e <strong>login por biometria</strong>, com credencial do aparelho revogada quando o acesso é removido.</li>
     </ul>
-    <p>O time trabalha com especificação antes do código, testes, commits convencionais e revisão por pull request.</p>
+    <h3>Portal web e API (NestJS)</h3>
+    <ul class="plain">
+      <li><strong>Acesso:</strong> login por e-mail ou telefone, recuperação de senha com token de uso único e limite por IP, convites por e-mail, aba Equipe e permissões por perfil.</li>
+      <li><strong>Escopo de dados:</strong> cada pessoa só enxerga as obras a que tem direito (403/404 padronizados).</li>
+      <li><strong>Obras:</strong> listagem e detalhe, arquivamento com motivo, 16 marcos com cadeia de prazos e replanejamento, ficha de energia, finalização de emergência e fechamento com o cliente.</li>
+      <li><strong>Execução:</strong> aprovação e reprovação de fotos obrigatórias, com avanço automático da sub-etapa.</li>
+      <li><strong>Visão gerencial:</strong> dashboard, card “Requer sua atenção”, central de notificações, busca global, histórico de alterações de papéis e parâmetros e e-mail de obras novas ao coordenador (12h e 18h, por fila e sem duplicar).</li>
+    </ul>
+    <h3>Qualidade e processo</h3>
+    <ul class="plain">
+      <li><strong>TDD:</strong> testes antes do código, com mais de 25 commits só de testes, além de gate de cobertura no repositório.</li>
+      <li>Contratos Zod compartilhados entre API e front-end, especificação prévia das telas e revisão por pull request.</li>
+      <li><strong>Protótipos e especificação de 53 telas mobile</strong>, com ferramentas que geram os PNGs e uma versão navegável.</li>
+    </ul>
   </section>
 
   <section>
