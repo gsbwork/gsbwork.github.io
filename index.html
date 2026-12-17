@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guilherme Sousa Barbosa — Desenvolvedor Front-End / Full Stack</title>
+<meta name="description" content="Portfólio de Guilherme Sousa Barbosa, desenvolvedor Front-End e Full Stack júnior em Anápolis-GO. Projetos em TypeScript, NestJS, React, Angular e Java.">
+<meta property="og:title" content="Guilherme Sousa Barbosa — Desenvolvedor Front-End / Full Stack">
+<meta property="og:description" content="Projetos, estudo de caso e tecnologias.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><nav aria-label="Principal">
+  <a class="brand" href="#">Guilherme S. Barbosa</a>
+  <ul><li><a href="#sobre">Sobre</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#habilidades">Habilidades</a></li><li><a href="#contato">Contato</a></li></ul>
+</nav></div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="role">Desenvolvedor Front-End · Full Stack júnior</p>
+    <h1>Guilherme Sousa Barbosa</h1>
+    <p class="lead">Construo sistemas completos, do banco de dados à tela, com código limpo, testes e documentação. Hoje trabalho em uma equipe que desenvolve um sistema de gestão de obras (portal web e app mobile) para uma empresa de engenharia.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projetos">Ver projetos</a>
+      <a class="btn" href="https://github.com/gsbwork">GitHub</a>
+    </div>
+  </div>
+
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <p>Sou de Anápolis-GO e curso Sistemas de Informação na Universidade Estadual de Goiás (conclusão prevista em 2028). Antes de programar profissionalmente, trabalhei em processos industriais e logísticos e como Técnico de Processos, fazendo levantamento de requisitos, validação de regras de negócio e testes funcionais de sistema interno. Essa vivência me ajuda a entender o problema do usuário antes de escrever código.</p>
+    <p>Busco minha primeira posição como desenvolvedor, para contribuir com a manutenção e a evolução de sistemas, com organização e boa comunicação em equipe.</p>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+
+    <article class="card">
+      <h3>Obra Digital MNS <span class="badge">Destaque</span></h3>
+      <p>Sistema de gestão de obras que substitui os grupos de WhatsApp por um app de campo com fotos geolocalizadas e um portal web. Desenvolvido por uma equipe contratada pela MNS Engenharia, onde atuo como desenvolvedor, com mais de 300 commits de agosto a dezembro de 2026.</p>
+      <ul class="tags"><li>TypeScript</li><li>NestJS</li><li>Prisma</li><li>PostgreSQL</li><li>Expo / React Native</li><li>Docker</li></ul>
+      <div class="links"><a href="obra-digital-mns.html">Ler o estudo de caso →</a><span>Repositório privado</span></div>
+    </article>
+
+    <article class="card">
+      <h3>EventOS</h3>
+      <p>Plataforma de gestão de eventos: cadastro de eventos e atividades, inscrições, presença por QR Code, avaliações, certificados em PDF e relatórios. O painel desktop e o site usam a mesma API REST e o mesmo banco. Tem 195 testes automatizados e documentação de arquitetura e decisões.</p>
+      <ul class="tags"><li>Java 21</li><li>Javalin</li><li>Swing</li><li>H2 / JDBC</li><li>JUnit 5</li></ul>
+      <div class="links"><a href="https://github.com/gsbwork/EventOS">Código no GitHub</a></div>
+    </article>
+
+    <article class="card">
+      <h3>Gestão de Apicultura</h3>
+      <p>Gestão de apiários, colmeias e colheitas de mel, feita em dupla. A versão 1 é uma API com arquitetura hexagonal; a versão 2 evolui para um monorepo com back-end NestJS, front-end Angular e autenticação JWT.</p>
+      <ul class="tags"><li>NestJS 11</li><li>Angular 21</li><li>Tailwind</li><li>TypeORM</li><li>Turborepo</li></ul>
+      <div class="links"><a href="https://github.com/gsbwork/projeto-apicultura-nest-v2">Versão 2</a><a href="https://github.com/gsbwork/projeto-apicultura-nest">Versão 1</a></div>
+    </article>
+
+    <article class="card">
+      <h3>Sistema de Gestão de Funcionários</h3>
+      <p>Teste técnico para uma vaga de Programador Java: aplicação desktop com cadastro e login, senha criptografada (SHA-256) e persistência em PostgreSQL com JDBC puro, sem ORM. Tem 48 testes automatizados e documentação técnica.</p>
+      <ul class="tags"><li>Java Swing</li><li>PostgreSQL</li><li>JDBC</li><li>Maven</li></ul>
+      <div class="links"><a href="https://github.com/gsbwork/sistema-gestao-funcionarios">Código no GitHub</a></div>
+    </article>
+
+    <article class="card">
+      <h3>FinFlow</h3>
+      <p>Gestão financeira pessoal com painel, lançamento rápido por texto, orçamentos por envelope e automações por webhook. A API tem proteção contra tentativas repetidas de acesso e autenticação por token.</p>
+      <ul class="tags"><li>React</li><li>TypeScript</li><li>Vite</li><li>Express</li></ul>
+      <div class="links"><span>Código disponível sob solicitação</span></div>
+    </article>
+  </section>
+
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <dl class="skills">
+      <dt>Front-end</dt><dd>React, Angular, React Native / Expo, Tailwind, IHC e modelagem de interfaces</dd>
+      <dt>Back-end</dt><dd>Node.js, NestJS, Java, PHP, C++</dd>
+      <dt>Banco de dados</dt><dd>PostgreSQL, Prisma, SQLite</dd>
+      <dt>Práticas</dt><dd>Git/GitHub, POO, arquitetura hexagonal, testes automatizados, metodologias ágeis</dd>
+    </dl>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Quer conversar sobre uma vaga ou ver algum projeto em detalhe? Me encontre no <a href="https://github.com/gsbwork">GitHub</a>.</p>
+    <!-- TODO: adicionar link do LinkedIn e e-mail de contato -->
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Guilherme Sousa Barbosa</div></footer>
+</body>
+</html>
